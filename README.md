@@ -1,0 +1,2 @@
+# setup_openclaw0token
+deploy_openclaw0token
